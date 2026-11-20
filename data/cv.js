@@ -14,7 +14,7 @@ export const experience = [
     points: [
       {
         title: "SYSVOL Repair Automation",
-        text: "Wrote a PowerShell script that performs DFSR SYSVOL authoritative/non-authoritative syncs across multiple domain controllers; a manual fix that grew with every server now finishes in about a minute, regardless of environment size.",
+        text: "Automated DFSR SYSVOL authoritative/non-authoritative restores across multiple domain controllers with PowerShell, cutting a per-server manual fix to about a minute regardless of environment size.",
       },
       {
         title: "Enterprise Incident Resolution",
