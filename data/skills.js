@@ -9,9 +9,10 @@ export const skills = [
     group: "IaC & Containers",
     items: ["Terraform", "Ansible", "Docker", "Docker Compose", "Kubernetes"],
   },
+  { group: "CI/CD", items: ["GitHub Actions", "OIDC"] },
   {
     group: "Networking",
-    items: ["TCP/IP", "Subnetting", "DNS", "VNets / VPCs", "Peering & Hub-Spoke", "UDRs & NVA Routing", "Load Balancers", "TLS"],
+    items: ["TCP/IP", "Subnetting", "DNS", "VNets / VPCs", "Peering & Hub-Spoke", "UDRs & NVA Routing", "Load Balancers", "Nginx", "TLS"],
   },
   {
     group: "Linux",
@@ -21,7 +22,7 @@ export const skills = [
     group: "Windows Server",
     items: ["Active Directory", "FSMO & Replication", "Kerberos", "DFSR / SYSVOL", "Group Policy", "PowerShell"],
   },
-  { group: "Languages", items: ["Python", "Java", "C", "JavaScript"] },
+  { group: "Languages", items: ["Python", "Go", "Java", "C", "JavaScript"] },
   { group: "Frameworks", items: ["FastAPI", "React", "Next.js"] },
   {
     group: "Databases",
