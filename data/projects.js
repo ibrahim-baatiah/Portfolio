@@ -58,11 +58,11 @@ export const projects = [
     repo: gh("ish"),
   },
   {
-    title: "HTTP Server",
+    title: "Go Todo API",
     description:
-      "A tiny web server in Java with zero frameworks: just raw sockets, hand-parsed requests and a lot of respect for the people who wrote Tomcat.",
-    tags: ["Java", "Networking", "Sockets"],
-    categories: ["Software"],
-    repo: gh("http-server"),
+      "A todo API in Go with no framework and no ORM, and far more infrastructure than a todo list deserves. Terraform builds the AWS side, Ansible sets up the server, and GitHub Actions ships every push with no SSH and no stored AWS keys.",
+    tags: ["Go", "PostgreSQL", "Docker Compose", "Terraform", "Ansible", "GitHub Actions", "AWS", "Nginx"],
+    categories: ["Software", "Cloud", "Automation"],
+    repo: gh("go-todo"),
   },
 ];
